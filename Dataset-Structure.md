@@ -85,3 +85,25 @@ Standard [TUM RGB-D format](https://vision.in.tum.de/data/datasets/rgbd-dataset/
 
 ### VILENS SLAM format (`poses.csv`)
 CSV with columns `timestamp, tx, ty, tz, qx, qy, qz, qw`. Read/written via `oxspires_tools.trajectory.file_interfaces.VilensSlamTrajReader/Writer`.
+
+
+## Notes
+### ROS message timestamps
+Rhere are two distinct timestamps associated with a ROS message in the ROSbag:
+
+- **Sensor Time (preferred)** 
+  The time when the data was actually captured by the sensor. This is the true acquisition time.
+
+- **ROS Receive Time** 
+  The time when the message is read from the bag or received by the system. This may include transport and processing delays.
+
+#### Example
+
+```python
+import rosbag
+
+bag = rosbag.Bag(bag_path)
+
+for topic, msg, t in bag.read_messages(topics=[topic_name]):
+    receive_time = t                 # when ROS reads the message
+    sensor_time = msg.header.stamp   # actual sensor capture time
