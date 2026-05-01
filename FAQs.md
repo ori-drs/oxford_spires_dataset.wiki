@@ -30,5 +30,6 @@ DOCKER_UID=$(id -u) DOCKER_GID=$(id -g) \
 ## Data format
 
 **Q: What coordinate frame are the LiDAR clouds in?**  
-Individual clouds in `undist-clouds/` are in the **base (body) frame**. Use the extrinsic `T_base_lidar` from `sensor.yaml` to convert to LiDAR frame, or `T_cam_lidar` to project directly into a camera.
+- Raw LiDAR clouds in `<sequence>/raw/lidar-clouds.zip` are in LiDAR sensor frame.
+- Undistorted clouds in `undist-clouds/` are in the **base (body) frame**. Use the extrinsic `T_base_lidar` from `sensor.yaml` to convert to LiDAR frame, or `T_cam_lidar` to project directly into a camera.
 
