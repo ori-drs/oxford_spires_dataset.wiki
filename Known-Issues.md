@@ -5,6 +5,7 @@
 | `2024-03-14-blenheim-palace-04` | Outside of the TLS ground truth area - no ground truth localisation |
 | `2024-03-15-bodleian-library-01` | Cable in the right camera image |
 | `2024-03-15-bodleian-library-01` | Contains regions outside TLS ground truth area - no ground truth localisation |
+| `2024-03-18-christ-church-01` | The ground truth trajetory is currently not available. An old version was deleted (see [Issue #55)](https://github.com/ori-drs/oxford_spires_dataset/issues/55) |
 | `2024-03-18-christ-church-04` | Outside of the TLS ground truth area - no ground truth localisation |
 | `2024-03-20-christ-church-05` | Contains only 5 Hz images (instead of 20 Hz) |
 | `2024-03-20-christ-church-06` | Contains only 5 Hz images (instead of 20 Hz) |
